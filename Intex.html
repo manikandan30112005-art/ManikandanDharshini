@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday my clm pondati thangoo M. Dharshini ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&family=Noto+Sans+Tamil:wght@400&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars"></div>
+<div id="hearts-container"></div>
+<div id="petals-container"></div>
+<div class="music-controls"><button id="musicBtn">♫ Play Music</button></div>
+<audio id="bgMusic" loop><source src="https://cdn.pixabay.com/audio/2022/10/30/audio_fbd2a7d3a5.mp3"></audio>
+<div class="progress-dots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+
+<section id="screen-countdown" class="screen active">
+<div class="glass-card neon-glow center-card">
+<p class="sub-text">Something special is waiting for you...</p>
+<h1 class="cursive">For My Dharshini</h1>
+<div id="countdown"><div><span id="cd-days">00</span><small>Days</small></div><div><span id="cd-hours">00</span><small>Hours</small></div><div><span id="cd-mins">00</span><small>Mins</small></div><div><span id="cd-secs">00</span><small>Secs</small></div></div>
+<button class="btn-primary" id="skipCountdown">Open Your Surprise ❤️</button>
+</div>
+</section>
+
+<section id="screen-wish" class="screen">
+<div class="glass-card neon-glow center-card">
+<h1 class="cursive big" id="birthdayTitle"></h1>
+<p class="wish-message" id="birthdayWishText"></p>
+<button class="btn-primary" id="toGardenBtn">Our Memories 🌸</button>
+</div>
+</section>
+
+<section id="screen-garden" class="screen scrollable">
+<div class="section-header"><h2 class="cursive">Memory Garden 🌸</h2><p>Un kooda irukkura ovvoru nimishamum special</p></div>
+<div class="garden-grid" id="gardenGrid"></div>
+<div class="center"><button class="btn-primary" id="toQuestionBtn">One More Thing... ❤️</button></div>
+</section>
+
+<section id="screen-question" class="screen">
+<div class="glass-card neon-glow center-card">
+<h2 class="cursive" id="questionText"></h2>
+<div class="question-btns"><button class="btn-primary" id="yesBtn">Yes ❤️</button><button class="btn-ghost" id="noBtn">Yosichu solren 🙈</button></div>
+</div>
+</section>
+
+<section id="screen-quiz" class="screen">
+<div class="glass-card center-card quiz-card">
+<p class="quiz-title">💕 Our Love Memory Quiz</p>
+<h2 class="quiz-q" id="quizQuestion"></h2>
+<div id="quizOptions" class="quiz-options"></div>
+<div class="quiz-progress"><div id="quizProgressBar"></div></div>
+<p class="quiz-count" id="quizCount"></p>
+</div>
+<div id="quizResult" class="glass-card neon-glow center-card hidden">
+<h2 class="cursive">Perfect! 😍</h2>
+<p id="quizResultText"></p>
+<button class="btn-primary" id="toLetterBtn">A Letter For You 💌</button>
+</div>
+</section>
+
+<section id="screen-letter" class="screen">
+<div class="envelope-wrapper" id="envelopeWrapper"><div class="envelope" id="envelope"><div class="envelope-flap"></div><div class="envelope-letter"><span>💌</span><p>A little letter for you...</p><small>Tap to open ❤️</small></div></div></div>
+<div id="openedLetter" class="glass-card letter-content hidden"><h2 class="cursive">My Dearest Dharshini,</h2><p id="typedLetter"></p><div class="center"><button class="btn-primary" id="replayBtn">Replay ✨</button></div></div>
+</section>
+
+<div id="confetti"></div>
+<script src="script.js"></script>
+</body>
+</html>
